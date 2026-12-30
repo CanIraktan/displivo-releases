@@ -10,7 +10,7 @@
 
 Displivo turns your phones, tablets, TVs and computers into extra screens for your Android phone. This repository is the download page for the app: stable versions appear under [Releases](https://github.com/CanIraktan/displivo-releases/releases). The source code is not published here.
 
-The first downloadable version is on its way.
+**[Download the latest version](https://github.com/CanIraktan/displivo-releases/releases/latest/download/Displivo.apk)** · [What's new](https://github.com/CanIraktan/displivo-releases/releases/latest)
 
 ### Which file do I need?
 
@@ -45,7 +45,7 @@ Each versioned APK has a `.sha256` file next to it. All APKs are signed with the
 
 Displivo telefonlarınızı, tabletlerinizi, TV'lerinizi ve bilgisayarlarınızı Android telefonunuz için ek ekrana dönüştürür. Bu depo uygulamanın indirme sayfasıdır: kararlı sürümler [Releases](https://github.com/CanIraktan/displivo-releases/releases) bölümünde yayınlanır. Kaynak kod burada yayınlanmaz.
 
-İndirilebilir ilk sürüm yakında burada olacak.
+**[Son sürümü indir](https://github.com/CanIraktan/displivo-releases/releases/latest/download/Displivo.apk)** · [Yenilikler (İngilizce)](https://github.com/CanIraktan/displivo-releases/releases/latest)
 
 ### Hangi dosya gerekli?
 
